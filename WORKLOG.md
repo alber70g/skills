@@ -30,3 +30,7 @@
 ## harness-2 skill: README entry
 
 - Added the untracked `skills/harness-2/` skill to the repo and a README contents link and section: Propose → Probe → Compose loop, improvement library, commands, `.harness2/` evidence folder and `scripts/lab.py`. Read all skill files; no absolute paths or credentials. Its 4 tests in `tests/test_lab.py` pass.
+
+## README: compact-for-task and deepseek-harness-plugin-dev
+
+- Compared `skills/*/SKILL.md` (14 skills) with the README (12 entries). Added contents links and sections for `compact-for-task` and `deepseek-harness-plugin-dev`, in alphabetical order. Descriptions are based on each SKILL.md and the file listing; the scaffold script and references were not run or read in full.

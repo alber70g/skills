@@ -4,7 +4,9 @@ A collection of agent skills for Claude Code and other agents, following the [Ag
 
 - [Skills](#skills)
 	- [autoresearch](#autoresearch)
+	- [compact-for-task](#compact-for-task)
 	- [continue-autonomously](#continue-autonomously)
+	- [deepseek-harness-plugin-dev](#deepseek-harness-plugin-dev)
 	- [expert-opinion](#expert-opinion)
 	- [fsearch](#fsearch)
 	- [general-guidelines](#general-guidelines)
@@ -32,12 +34,28 @@ Autonomous experimentation mode: interviews you, sets up a `.lab/` directory, th
 npx skills@latest add alber70g/skills --skill autoresearch
 ```
 
+## compact-for-task
+
+Writes one `/compact` command for the task you name: a Keep list (goal, spec and file paths, decisions, constraints, progress, open questions) and a Drop list (stale logs and test output, abandoned approaches, large file contents). Adds the prompt to run after compaction. Does not start the task or change files.
+
+```bash
+npx skills@latest add alber70g/skills --skill compact-for-task
+```
+
 ## continue-autonomously
 
 Keeps the agent moving without stopping to ask. Sorts decisions into three tiers: trivial (just decide), load-bearing (log to `DECISIONS.md` and proceed), and high-risk (log and stop).
 
 ```bash
 npx skills@latest add alber70g/skills --skill continue-autonomously
+```
+
+## deepseek-harness-plugin-dev
+
+Creates, modifies, debugs and packages DeepSeek Harness (`dsh`) plugins built on Cordis: function plugins, model-callable tools, services, events, configurable plugins and installable bundles. `references/` holds one guide per topic (lifecycle and effects, tools, services, events, composition and HMR, config and packaging, diagnostics), `assets/` holds plugin templates, and `scripts/scaffold.mjs` generates a starting plugin. Requires a DeepSeek Harness checkout or an installed `dsh`.
+
+```bash
+npx skills@latest add alber70g/skills --skill deepseek-harness-plugin-dev
 ```
 
 ## expert-opinion
