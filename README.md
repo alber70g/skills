@@ -15,6 +15,7 @@ A collection of agent skills for Claude Code and other agents, following the [Ag
 	- [notify-user](#notify-user)
 	- [orchestrator](#orchestrator)
 	- [review-session](#review-session)
+	- [save-and-push](#save-and-push)
 	- [turn-based-discovery](#turn-based-discovery)
 	- [writing-clearly](#writing-clearly)
 
@@ -120,6 +121,14 @@ Reviews a session, started with `/review-session`: traces each user correction, 
 
 ```bash
 npx skills@latest add alber70g/skills --skill review-session
+```
+
+## save-and-push
+
+Saves the session state to the project worklog so a new session can continue without the conversation: one block with all open items at the top, session entries newest first. Migrates a worklog that is oldest-first or has open items spread over its entries, after approval, and reports entry and item counts before and after. Then sorts changed files into include, leave out and ask, shows the file list and commit message, and commits and pushes only after the user approves. Project rules in `AGENTS.md` or `CLAUDE.md` win.
+
+```bash
+npx skills@latest add alber70g/skills --skill save-and-push
 ```
 
 ## turn-based-discovery

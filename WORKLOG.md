@@ -34,3 +34,9 @@
 ## README: compact-for-task and deepseek-harness-plugin-dev
 
 - Compared `skills/*/SKILL.md` (14 skills) with the README (12 entries). Added contents links and sections for `compact-for-task` and `deepseek-harness-plugin-dev`, in alphabetical order. Descriptions are based on each SKILL.md and the file listing; the scaffold script and references were not run or read in full.
+
+## save-and-push skill
+
+- Added `skills/save-and-push/SKILL.md` (64 lines, no scripts): worklog layout with an open-items block at the top and entries newest first, one-time migration with counts, commit scope by include / leave out / ask, commit and push only after approval.
+- Added the README contents link and section, between `review-session` and `turn-based-discovery`.
+- Not tested in a live session yet. First run planned in `estate-management-bvs-prive` (worklog there is oldest-first with open items per entry).
