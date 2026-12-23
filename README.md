@@ -12,6 +12,7 @@ A collection of agent skills for Claude Code and other agents, following the [Ag
 	- [general-guidelines](#general-guidelines)
 	- [harness-2](#harness-2)
 	- [linkedin-post-formatter](#linkedin-post-formatter)
+	- [new-task-from-ontology](#new-task-from-ontology)
 	- [notify-user](#notify-user)
 	- [orchestrator](#orchestrator)
 	- [review-session](#review-session)
@@ -97,6 +98,14 @@ Formats and drafts LinkedIn posts using Unicode bold/italic typography (LinkedIn
 
 ```bash
 npx skills@latest add alber70g/skills --skill linkedin-post-formatter
+```
+
+## new-task-from-ontology
+
+Starts a task in a new terminal window with its own agent session, from an ontology repository. Searches the ontology for what is relevant to the task, asks the user the open questions, and writes one goal prompt with context, requirements and acceptance criteria. Uses `/goal` for large tasks; the user chooses `/orchestrator` or `/continue-autonomously`. Picks the launcher and model, shows everything for approval, then opens the window. Launchers, models and terminal command come from `AGENTS.md` or `CLAUDE.md`, not from the skill.
+
+```bash
+npx skills@latest add alber70g/skills --skill new-task-from-ontology
 ```
 
 ## notify-user
