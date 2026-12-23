@@ -66,6 +66,9 @@ Temporary or chat-only files are not reachable from the new session.
 
 Apply the routing from step 1 to the task. Say which launcher and model you chose and why, in one line.
 
+If the setup names a separate model for executor sub-agents (for example on long tasks), put that model
+in the prompt as the one to use for sub-agents.
+
 ## 6. Approve and launch
 
 1. Show the user: working directory, launcher, model, mode, and the full prompt.
